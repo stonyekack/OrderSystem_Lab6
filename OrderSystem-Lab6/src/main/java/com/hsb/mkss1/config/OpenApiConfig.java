@@ -1,13 +1,15 @@
 package com.hsb.mkss1.config;
 
+import java.util.List;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
 import io.swagger.v3.oas.models.OpenAPI;
 import io.swagger.v3.oas.models.info.Contact;
 import io.swagger.v3.oas.models.info.Info;
 import io.swagger.v3.oas.models.info.License;
 import io.swagger.v3.oas.models.servers.Server;
-import java.util.List;
-import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration;
 
 /** General API information shown in the OpenAPI document and in Swagger UI (/swagger-ui.html). */
 @Configuration
@@ -26,7 +28,7 @@ public class OpenApiConfig {
                                 404 = resource not found, 409 = action not allowed in the order's current status, \
                                 400 = invalid input.""")
                         .version("1.0.0")
-                        .contact(new Contact().name("TODO: your name").email("todo@example.org")
+                        .contact(new Contact().name("Soumar, Derick, Malik")
                                 .url("https://www.hs-bremen.de"))
                         .license(new License().name("Apache 2.0").url("https://www.apache.org/licenses/LICENSE-2.0")))
                 .servers(List.of(
